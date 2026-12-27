@@ -1,0 +1,16 @@
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Hamid Yarali, OU=MyHealthMaster, O=Hamid Yarali, C=IR
+Signer #1 certificate SHA-256 digest: 14fe33ac5e284bf019cb68fc6ebfe8c304f9a28eb0a5c1b7ca8c100a85d2304b
+Signer #1 certificate SHA-1 digest: dc2633df40167c20a891e4fc3e1126e345c83119
+Signer #1 certificate MD5 digest: 8d4019be6bd4cf052552932deffb4e99
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 4096
+Signer #1 public key SHA-256 digest: cb7824fb56da4b7f0419c44c6f7971f0db6b89033d79cbd7535e62f1d689fa70
+Signer #1 public key SHA-1 digest: 9cb6999191680a57759a26e69094d43700f78fba
+Signer #1 public key MD5 digest: c3de99e5aa39d634368f831d914079b6
